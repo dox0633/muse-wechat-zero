@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+
+# Private runtime credentials & databases (NEVER commit)
+data/
+.muse-wechat-zero/
+session.json
+owner.json
+contacts.json
+unknown_senders.json
+*.db
+*.db-wal
+*.db-shm
+*.log
+*.pid
+*.heartbeat
+*.lock
+qr-*.png
+media/
+
+# Local temporary development artifacts
+.upstream_ref_tmp/
+.pytest_cache/
